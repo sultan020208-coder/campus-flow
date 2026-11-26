@@ -1,0 +1,10 @@
+{
+  "description": "A simple web application designed to help users complete a focused task with ease.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
